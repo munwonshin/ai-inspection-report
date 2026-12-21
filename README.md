@@ -4,8 +4,6 @@
 
 **핵심 결과:** 작성시간 평균 약 **60분 → 3분(95% 단축)** · 초기 본인 실무 **3건 이상 적용·자체 측정** · [최신 v0.4.28 Release](https://github.com/munwonshin/ai-inspection-report/releases/tag/v0.4.28) · [버전별 개선 이력](docs/CHANGELOG.md)
 
-> **PM 관점에서 보여주려는 경험:** 실무 문제 발견 → 사용자 작업 흐름 정리 → MVP 범위 결정 → 업무 적용 → 피드백과 오류로 반복 개선 → 품질 검증과 배포 → 다음 개선 과제 선정
-
 **최신 개선 · v0.4.28(2026-11-17):** HWP 저장에 기본 120초 제한을 두고, 작업을 소유한 프로세스를 정리했습니다. 저장이 실패해도 편집 내용을 보존하고 다시 시도할 수 있게 했으며, PDF는 공개 API로 대체했습니다. UI 비동기 처리와 승인 저장 모듈은 분리했습니다. 단위 **163/163**, 수용 **28/28**, GUI QA **4/4**, 실제 EXE **10분기·HWP 6개 재열기**를 확인했습니다. [새 버전 검증·범위](docs/product/V028_QUALITY_REVIEW.md) · [저장·복구 안내](docs/SAVE_JOB_RECOVERY.md)
 
 ## 1. 프로젝트 개요와 나의 역할
@@ -14,7 +12,7 @@
 | --- | --- |
 | **문제·대상 사용자** | AI바우처 사업계획서와 회의록을 보고 결과서를 작성·검수하는 담당자. 특정 사업의 양식과 승인 절차를 다루는 만큼 쓰는 사람이 한정된 업무용 제품 |
 | **제품** | PDF·HWP 사업계획서와 회의록 입력 → AI 초안 → 사람 검토·직접 편집·채팅 수정 → 승인 → 기존 HWP 양식 저장 |
-| **기획·운영 관점 역할** | 반복 업무와 사용자 흐름 분석, MVP 범위 결정, 기능 개선과 우선순위 판단, 검수·수용 기준 정의, 테스트·배포 결과 확인 |
+| **담당 역할** | 반복 업무와 사용자 흐름 분석, MVP 범위 결정, 기능 개선과 우선순위 판단, 검수·수용 기준 정의, 테스트·배포 결과 확인 |
 | **진행 방식** | 1인 업무 개선 프로젝트. 문제 정의·우선순위·수용 기준·결과 검토를 맡고, **Codex 등 AI 도구로 분석·구현·테스트**를 진행 |
 
 ## 2. 왜 만들었고, 무엇을 먼저 해결했나
@@ -66,7 +64,7 @@
 
 **기획 → 구현 → 출시 근거:** C1의 목표, MVP, 5개 User Story, 수용 기준 14개를 정의했습니다. 합성 시나리오 48회에서 **미검토 저장 진입 18/18 → 0/18**, **정상 저장 오차단 0/30 유지**를 확인했습니다. 이어서 수용 **26/26**, 기존 단위 **151/151**, GUI QA **4/4**를 확인했습니다. 실제 Windows EXE에서도 HWP 저장·재열기·서식·장문을 검증한 뒤 **2026-11-16 v0.4.27을 정식 배포**했습니다. 위 차단 수치는 합성 시나리오의 저장 함수 진입 기준이며, 운영 사고 감소 효과는 후속 관찰 대상으로 구분합니다.
 
-[**C1 상세 PM 사례 연구**](docs/product/PM_CASE_STUDY.md) · [PRD·우선순위·수용 기준](docs/product/PRD_PUBLIC.md) · [배포 검증 기록](docs/product/EXE_RELEASE_REVIEW.md)
+[**C1 상세 사례 연구**](docs/product/PM_CASE_STUDY.md) · [PRD·우선순위·수용 기준](docs/product/PRD_PUBLIC.md) · [배포 검증 기록](docs/product/EXE_RELEASE_REVIEW.md)
 
 ## 5. 제품을 개선하며 배운 점과 다음 단계
 
@@ -83,7 +81,7 @@
 
 **전체 제품:** [버전별 개선 이력](docs/CHANGELOG.md) · [개발·검증 기록](docs/DEVELOPMENT_TEST_RECORD_PUBLIC.md) · [사용·설치 안내](docs/USAGE.md)
 
-**최신 개선 심화 자료:** [PM 사례 연구](docs/product/PM_CASE_STUDY.md) · [PRD](docs/product/PRD_PUBLIC.md) · [의사결정 기록](docs/product/DECISION_LOG_PUBLIC.md) · [UX 화면·Figma 제작 명세](docs/product/UX_PROTOTYPE_SPEC.md) · [사용자 여정 가설·후속 조사 설계](docs/product/USER_RESEARCH_JOURNEY.md) · [실제 HWP E2E](docs/product/C1_E2E_REVIEW.md)
+**최신 개선 자료:** [사례 연구](docs/product/PM_CASE_STUDY.md) · [PRD](docs/product/PRD_PUBLIC.md) · [의사결정 기록](docs/product/DECISION_LOG_PUBLIC.md) · [UX 화면·Figma 제작 명세](docs/product/UX_PROTOTYPE_SPEC.md) · [사용자 여정 가설·후속 조사 설계](docs/product/USER_RESEARCH_JOURNEY.md) · [실제 HWP E2E](docs/product/C1_E2E_REVIEW.md)
 
 **Windows 설치:** [v0.4.28 다운로드](https://github.com/munwonshin/ai-inspection-report/releases/download/v0.4.28/AIInspectionReport-0.4.28-windows-x64.zip) · [Release·체크섬](https://github.com/munwonshin/ai-inspection-report/releases/tag/v0.4.28) · [이전 v0.4.27](https://github.com/munwonshin/ai-inspection-report/releases/tag/v0.4.27) · [v0.4.26](https://github.com/munwonshin/ai-inspection-report/releases/tag/v0.4.26)
 
